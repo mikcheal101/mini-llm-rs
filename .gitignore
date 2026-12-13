@@ -1,0 +1,10 @@
+/target
+
+# Generated books (built from .tutorial/ with build.sh)
+/model-tutorial.md
+/model-exercises.md
+/model-tutorial.pdf
+/model-exercises.pdf
+/.tutorial
+
+wifi-fix.md
